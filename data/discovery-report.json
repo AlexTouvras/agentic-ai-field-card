@@ -1,18 +1,117 @@
 {
-  "discoveredAt": "2026-09-04T16:04:13.298Z",
+  "discoveredAt": "2026-12-01T14:03:16.606Z",
   "summary": {
     "watchlistItems": 16,
-    "notOnCard": 6,
+    "notOnCard": 13,
     "freshReleases": 14,
     "novelSearchHits": 35,
-    "candidateCount": 18
+    "candidateCount": 25
   },
   "candidates": [
     {
       "kind": "watchlist-not-on-card",
+      "name": "LangGraph",
+      "reason": "Tracked in watchlist but not present on the public card",
+      "stars": 45661,
+      "docs": [
+        "https://langchain-ai.github.io/langgraph/"
+      ],
+      "repos": [
+        "langchain-ai/langgraph"
+      ],
+      "constraint": "control",
+      "priority": "high"
+    },
+    {
+      "kind": "watchlist-not-on-card",
+      "name": "CrewAI",
+      "reason": "Tracked in watchlist but not present on the public card",
+      "stars": 61407,
+      "docs": [
+        "https://docs.crewai.com/"
+      ],
+      "repos": [
+        "crewAIInc/crewAI"
+      ],
+      "constraint": "speed",
+      "priority": "high"
+    },
+    {
+      "kind": "watchlist-not-on-card",
+      "name": "LlamaIndex",
+      "reason": "Tracked in watchlist but not present on the public card",
+      "stars": 53094,
+      "docs": [
+        "https://docs.llamaindex.ai/"
+      ],
+      "repos": [
+        "run-llama/llama_index"
+      ],
+      "constraint": "data",
+      "priority": "high"
+    },
+    {
+      "kind": "watchlist-not-on-card",
+      "name": "OpenAI Agents SDK",
+      "reason": "Tracked in watchlist but not present on the public card",
+      "stars": 30972,
+      "docs": [
+        "https://openai.github.io/openai-agents-python/"
+      ],
+      "repos": [
+        "openai/openai-agents-python"
+      ],
+      "constraint": "handoffs",
+      "priority": "high"
+    },
+    {
+      "kind": "watchlist-not-on-card",
+      "name": "Claude Agent SDK",
+      "reason": "Tracked in watchlist but not present on the public card",
+      "stars": 8680,
+      "docs": [
+        "https://code.claude.com/docs/en/agent-sdk/overview"
+      ],
+      "repos": [
+        "anthropics/claude-agent-sdk-python",
+        "anthropics/claude-agent-sdk-typescript"
+      ],
+      "constraint": "anthropic",
+      "priority": "high"
+    },
+    {
+      "kind": "watchlist-not-on-card",
+      "name": "Pydantic AI",
+      "reason": "Tracked in watchlist but not present on the public card",
+      "stars": 21482,
+      "docs": [
+        "https://ai.pydantic.dev/"
+      ],
+      "repos": [
+        "pydantic/pydantic-ai"
+      ],
+      "constraint": "typed",
+      "priority": "high"
+    },
+    {
+      "kind": "watchlist-not-on-card",
+      "name": "Google ADK",
+      "reason": "Tracked in watchlist but not present on the public card",
+      "stars": 22466,
+      "docs": [
+        "https://google.github.io/adk-docs/"
+      ],
+      "repos": [
+        "google/adk-python"
+      ],
+      "constraint": "google",
+      "priority": "high"
+    },
+    {
+      "kind": "watchlist-not-on-card",
       "name": "AG2",
       "reason": "Tracked in watchlist but not present on the public card",
-      "stars": 4901,
+      "stars": 5096,
       "docs": [
         "https://docs.ag2.ai/"
       ],
@@ -20,13 +119,13 @@
         "ag2ai/ag2"
       ],
       "constraint": "multiagent",
-      "priority": "medium"
+      "priority": "high"
     },
     {
       "kind": "watchlist-not-on-card",
       "name": "Semantic Kernel",
       "reason": "Tracked in watchlist but not present on the public card",
-      "stars": 28530,
+      "stars": 28820,
       "docs": [
         "https://learn.microsoft.com/en-us/semantic-kernel/"
       ],
@@ -40,7 +139,7 @@
       "kind": "watchlist-not-on-card",
       "name": "Haystack",
       "reason": "Tracked in watchlist but not present on the public card",
-      "stars": 26416,
+      "stars": 27146,
       "docs": [
         "https://docs.haystack.deepset.ai/"
       ],
@@ -54,7 +153,7 @@
       "kind": "watchlist-not-on-card",
       "name": "Mastra",
       "reason": "Tracked in watchlist but not present on the public card",
-      "stars": 27696,
+      "stars": 29940,
       "docs": [
         "https://mastra.ai/docs"
       ],
@@ -68,7 +167,7 @@
       "kind": "watchlist-not-on-card",
       "name": "Vercel AI SDK",
       "reason": "Tracked in watchlist but not present on the public card",
-      "stars": 26577,
+      "stars": 28315,
       "docs": [
         "https://sdk.vercel.ai/docs"
       ],
@@ -82,7 +181,7 @@
       "kind": "watchlist-not-on-card",
       "name": "Dapr Agents",
       "reason": "Tracked in watchlist but not present on the public card",
-      "stars": 744,
+      "stars": 781,
       "docs": [
         "https://docs.dapr.io/developing-ai/dapr-agents/"
       ],
@@ -96,7 +195,7 @@
       "kind": "github-search-novel",
       "name": "MetaGPT",
       "reason": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
-      "stars": 70221,
+      "stars": 71543,
       "docs": [
         "https://atoms.dev/"
       ],
@@ -108,35 +207,9 @@
     },
     {
       "kind": "github-search-novel",
-      "name": "nanobot",
-      "reason": "Ultra-lightweight, open-source, self-hosted personal AI agent framework in Python with WebUI, tools, memory, MCP, multi-agent workflows, automation, and chat apps",
-      "stars": 47707,
-      "docs": [
-        "https://nanobot.wiki"
-      ],
-      "repos": [
-        "HKUDS/nanobot"
-      ],
-      "htmlUrl": "https://github.com/HKUDS/nanobot",
-      "priority": "high"
-    },
-    {
-      "kind": "github-search-novel",
-      "name": "hyperframes",
-      "reason": "Write HTML. Render video. Built for agents.",
-      "stars": 43935,
-      "docs": [],
-      "repos": [
-        "heygen-com/hyperframes"
-      ],
-      "htmlUrl": "https://github.com/heygen-com/hyperframes",
-      "priority": "high"
-    },
-    {
-      "kind": "github-search-novel",
       "name": "AstrBot",
       "reason": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
-      "stars": 40010,
+      "stars": 47816,
       "docs": [
         "https://astrbot.app"
       ],
@@ -150,7 +223,7 @@
       "kind": "github-search-novel",
       "name": "Anthropic-Cybersecurity-Skills",
       "reason": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0",
-      "stars": 32156,
+      "stars": 37005,
       "docs": [
         "https://mahipal.engineer/Anthropic-Cybersecurity-Skills/"
       ],
@@ -162,23 +235,35 @@
     },
     {
       "kind": "github-search-novel",
-      "name": "nanoclaw",
-      "reason": "A lightweight alternative to OpenClaw that runs in containers for security. Connects to WhatsApp, Telegram, Slack, Discord, Gmail and other messaging apps,, has memory, scheduled jobs, and runs directly on Anthropic's Agents SDK",
-      "stars": 30698,
+      "name": "TencentDB-Agent-Memory",
+      "reason": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
+      "stars": 31299,
       "docs": [
-        "https://nanoclaw.dev"
+        "https://tencentdb-agent-memory.com/"
       ],
       "repos": [
-        "nanocoai/nanoclaw"
+        "TencentCloud/TencentDB-Agent-Memory"
       ],
-      "htmlUrl": "https://github.com/nanocoai/nanoclaw",
+      "htmlUrl": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+      "priority": "high"
+    },
+    {
+      "kind": "github-search-novel",
+      "name": "12-factor-agents",
+      "reason": "What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?",
+      "stars": 27511,
+      "docs": [],
+      "repos": [
+        "humanlayer/12-factor-agents"
+      ],
+      "htmlUrl": "https://github.com/humanlayer/12-factor-agents",
       "priority": "high"
     },
     {
       "kind": "github-search-novel",
       "name": "Open-AutoGLM",
       "reason": "An Open Phone Agent Model & Framework. Unlocking the AI Phone for Everyone",
-      "stars": 26162,
+      "stars": 26706,
       "docs": [
         "https://autoglm.z.ai/blog"
       ],
@@ -190,21 +275,9 @@
     },
     {
       "kind": "github-search-novel",
-      "name": "TencentDB-Agent-Memory",
-      "reason": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
-      "stars": 25917,
-      "docs": [],
-      "repos": [
-        "TencentCloud/TencentDB-Agent-Memory"
-      ],
-      "htmlUrl": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "priority": "high"
-    },
-    {
-      "kind": "github-search-novel",
       "name": "python-sdk",
       "reason": "The official Python SDK for Model Context Protocol servers and clients",
-      "stars": 24205,
+      "stars": 25026,
       "docs": [
         "https://py.sdk.modelcontextprotocol.io/"
       ],
@@ -216,9 +289,23 @@
     },
     {
       "kind": "github-search-novel",
+      "name": "agent-zero",
+      "reason": "Agent Zero AI framework",
+      "stars": 20037,
+      "docs": [
+        "https://agent-zero.ai"
+      ],
+      "repos": [
+        "agent0ai/agent-zero"
+      ],
+      "htmlUrl": "https://github.com/agent0ai/agent-zero",
+      "priority": "high"
+    },
+    {
+      "kind": "github-search-novel",
       "name": "typescript-sdk",
       "reason": "The official TypeScript SDK for Model Context Protocol servers and clients",
-      "stars": 13325,
+      "stars": 13853,
       "docs": [
         "https://ts.sdk.modelcontextprotocol.io/v2"
       ],
@@ -232,7 +319,7 @@
       "kind": "github-search-novel",
       "name": "mcp-chrome",
       "reason": "Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search.",
-      "stars": 12386,
+      "stars": 12569,
       "docs": [],
       "repos": [
         "hangwin/mcp-chrome"
@@ -244,7 +331,7 @@
       "kind": "github-search-novel",
       "name": "registry",
       "reason": "A community driven registry service for Model Context Protocol (MCP) servers.",
-      "stars": 7218,
+      "stars": 7519,
       "docs": [
         "https://github.com/modelcontextprotocol/registry/tree/main/docs"
       ],
@@ -253,155 +340,167 @@
       ],
       "htmlUrl": "https://github.com/modelcontextprotocol/registry",
       "priority": "high"
+    },
+    {
+      "kind": "github-search-novel",
+      "name": "gemini-notebook-mcp-cli",
+      "reason": "Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills.",
+      "stars": 6649,
+      "docs": [],
+      "repos": [
+        "jacob-bd/gemini-notebook-mcp-cli"
+      ],
+      "htmlUrl": "https://github.com/jacob-bd/gemini-notebook-mcp-cli",
+      "priority": "high"
     }
   ],
   "freshReleases": [
     {
       "name": "LangGraph",
-      "onCard": true,
+      "onCard": false,
       "release": {
-        "tag": "sdk==0.4.4",
-        "publishedAt": "2026-08-27T21:25:36Z",
-        "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.4"
+        "tag": "cli==0.4.44",
+        "publishedAt": "2026-11-25T20:52:34Z",
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44"
       },
-      "daysSinceRelease": 7
+      "daysSinceRelease": 5
     },
     {
       "name": "CrewAI",
-      "onCard": true,
+      "onCard": false,
       "release": {
-        "tag": "1.15.20",
-        "publishedAt": "2026-09-04T12:42:21Z",
-        "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.20"
+        "tag": "1.15.47",
+        "publishedAt": "2026-11-30T13:42:56Z",
+        "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.47"
       },
-      "daysSinceRelease": 0
+      "daysSinceRelease": 1
     },
     {
       "name": "LlamaIndex",
-      "onCard": true,
+      "onCard": false,
       "release": {
-        "tag": "v0.14.24",
-        "publishedAt": "2026-08-19T18:48:01Z",
-        "url": "https://github.com/run-llama/llama_index/releases/tag/v0.14.24"
+        "tag": "v0.14.26",
+        "publishedAt": "2026-11-13T22:38:15Z",
+        "url": "https://github.com/run-llama/llama_index/releases/tag/v0.14.26"
       },
-      "daysSinceRelease": 15
+      "daysSinceRelease": 17
     },
     {
       "name": "Microsoft Agent Framework",
       "onCard": true,
       "release": {
-        "tag": "python-1.17.0",
-        "publishedAt": "2026-09-03T09:49:35Z",
-        "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.17.0"
+        "tag": "python-1.26.0",
+        "publishedAt": "2026-11-13T08:28:16Z",
+        "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.26.0"
       },
-      "daysSinceRelease": 1
+      "daysSinceRelease": 18
     },
     {
       "name": "OpenAI Agents SDK",
-      "onCard": true,
+      "onCard": false,
       "release": {
-        "tag": "v0.22.0",
-        "publishedAt": "2026-08-19T13:44:38Z",
-        "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.22.0"
-      },
-      "daysSinceRelease": 16
-    },
-    {
-      "name": "Claude Agent SDK",
-      "onCard": true,
-      "release": {
-        "tag": "v0.2.152",
-        "publishedAt": "2026-09-02T22:48:51Z",
-        "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.152"
-      },
-      "daysSinceRelease": 1
-    },
-    {
-      "name": "Pydantic AI",
-      "onCard": true,
-      "release": {
-        "tag": "v2.39.0",
-        "publishedAt": "2026-09-04T04:18:52Z",
-        "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.39.0"
+        "tag": "v0.26.1",
+        "publishedAt": "2026-11-30T18:53:08Z",
+        "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1"
       },
       "daysSinceRelease": 0
     },
     {
-      "name": "Google ADK",
-      "onCard": true,
+      "name": "Claude Agent SDK",
+      "onCard": false,
       "release": {
-        "tag": "v2.8.0",
-        "publishedAt": "2026-08-26T23:25:15Z",
-        "url": "https://github.com/google/adk-python/releases/tag/v2.8.0"
+        "tag": "v0.2.189",
+        "publishedAt": "2026-11-25T02:22:26Z",
+        "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.189"
       },
-      "daysSinceRelease": 8
+      "daysSinceRelease": 6
+    },
+    {
+      "name": "Pydantic AI",
+      "onCard": false,
+      "release": {
+        "tag": "v2.77.0",
+        "publishedAt": "2026-11-27T23:32:31Z",
+        "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0"
+      },
+      "daysSinceRelease": 3
+    },
+    {
+      "name": "Google ADK",
+      "onCard": false,
+      "release": {
+        "tag": "v2.15.1",
+        "publishedAt": "2026-11-25T01:01:43Z",
+        "url": "https://github.com/google/adk-python/releases/tag/v2.15.1"
+      },
+      "daysSinceRelease": 6
     },
     {
       "name": "AG2",
       "onCard": false,
       "release": {
-        "tag": "v1.0.3",
-        "publishedAt": "2026-08-28T20:15:52Z",
-        "url": "https://github.com/ag2ai/ag2/releases/tag/v1.0.3"
+        "tag": "v1.4.0",
+        "publishedAt": "2026-11-29T16:38:27Z",
+        "url": "https://github.com/ag2ai/ag2/releases/tag/v1.4.0"
       },
-      "daysSinceRelease": 6
-    },
-    {
-      "name": "Semantic Kernel",
-      "onCard": false,
-      "release": {
-        "tag": "dotnet-1.80.1",
-        "publishedAt": "2026-09-03T18:39:43Z",
-        "url": "https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.80.1"
-      },
-      "daysSinceRelease": 0
+      "daysSinceRelease": 1
     },
     {
       "name": "Haystack",
       "onCard": false,
       "release": {
-        "tag": "v3.1.1",
-        "publishedAt": "2026-09-03T09:27:52Z",
-        "url": "https://github.com/deepset-ai/haystack/releases/tag/v3.1.1"
+        "tag": "v3.5.0",
+        "publishedAt": "2026-11-10T12:34:55Z",
+        "url": "https://github.com/deepset-ai/haystack/releases/tag/v3.5.0"
       },
-      "daysSinceRelease": 1
+      "daysSinceRelease": 21
     },
     {
       "name": "Mastra",
       "onCard": false,
       "release": {
-        "tag": "@mastra/core@1.64.0",
-        "publishedAt": "2026-09-04T13:14:28Z",
-        "url": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.64.0"
+        "tag": "@mastra/core@1.86.0",
+        "publishedAt": "2026-11-25T10:00:05Z",
+        "url": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.86.0"
       },
-      "daysSinceRelease": 0
+      "daysSinceRelease": 6
     },
     {
       "name": "Vercel AI SDK",
       "onCard": false,
       "release": {
-        "tag": "@ai-sdk/workflow-harness@1.0.101",
-        "publishedAt": "2026-09-03T17:30:09Z",
-        "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.101"
+        "tag": "@ai-sdk/vue@2.0.295",
+        "publishedAt": "2026-11-30T18:58:58Z",
+        "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%402.0.295"
       },
       "daysSinceRelease": 0
+    },
+    {
+      "name": "Dapr Agents",
+      "onCard": false,
+      "release": {
+        "tag": "v1.1.1",
+        "publishedAt": "2026-11-10T20:12:01Z",
+        "url": "https://github.com/dapr/dapr-agents/releases/tag/v1.1.1"
+      },
+      "daysSinceRelease": 20
     },
     {
       "name": "MCP",
       "onCard": true,
       "release": {
-        "tag": "2026.8.31",
-        "publishedAt": "2026-08-31T20:34:32Z",
-        "url": "https://github.com/modelcontextprotocol/servers/releases/tag/2026.8.31"
+        "tag": "v2.6.0",
+        "publishedAt": "2026-11-27T09:51:35Z",
+        "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0"
       },
-      "daysSinceRelease": 3
+      "daysSinceRelease": 4
     }
   ],
   "watchlistStatus": [
     {
       "name": "LangGraph",
-      "onCard": true,
-      "onCardDetected": true,
+      "onCard": false,
+      "onCardDetected": false,
       "constraint": "control",
       "docs": [
         "https://langchain-ai.github.io/langgraph/"
@@ -409,9 +508,9 @@
       "repos": [
         {
           "fullName": "langchain-ai/langgraph",
-          "stars": 41054,
-          "forks": 6933,
-          "pushedAt": "2026-09-03T15:23:28Z",
+          "stars": 45661,
+          "forks": 7912,
+          "pushedAt": "2026-12-01T06:23:59Z",
           "description": "Build resilient agents.",
           "homepage": "https://docs.langchain.com/oss/python/langgraph/",
           "topics": [
@@ -436,29 +535,29 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "sdk==0.4.4",
-            "publishedAt": "2026-08-27T21:25:36Z",
-            "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.4"
+            "tag": "cli==0.4.44",
+            "publishedAt": "2026-11-25T20:52:34Z",
+            "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44"
           },
-          "daysSincePush": 1,
-          "daysSinceRelease": 7
+          "daysSincePush": 0,
+          "daysSinceRelease": 5
         }
       ],
       "signal": {
-        "stars": 41054,
-        "daysSincePush": 1,
-        "daysSinceRelease": 7,
+        "stars": 45661,
+        "daysSincePush": 0,
+        "daysSinceRelease": 5,
         "latestRelease": {
-          "tag": "sdk==0.4.4",
-          "publishedAt": "2026-08-27T21:25:36Z",
-          "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.4"
+          "tag": "cli==0.4.44",
+          "publishedAt": "2026-11-25T20:52:34Z",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44"
         }
       }
     },
     {
       "name": "CrewAI",
-      "onCard": true,
-      "onCardDetected": true,
+      "onCard": false,
+      "onCardDetected": false,
       "constraint": "speed",
       "docs": [
         "https://docs.crewai.com/"
@@ -466,9 +565,9 @@
       "repos": [
         {
           "fullName": "crewAIInc/crewAI",
-          "stars": 58087,
-          "forks": 8335,
-          "pushedAt": "2026-09-04T14:49:48Z",
+          "stars": 61407,
+          "forks": 9345,
+          "pushedAt": "2026-12-01T13:03:11Z",
           "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
           "homepage": "https://crewai.com",
           "topics": [
@@ -480,29 +579,29 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "1.15.20",
-            "publishedAt": "2026-09-04T12:42:21Z",
-            "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.20"
+            "tag": "1.15.47",
+            "publishedAt": "2026-11-30T13:42:56Z",
+            "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.47"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 0
+          "daysSinceRelease": 1
         }
       ],
       "signal": {
-        "stars": 58087,
+        "stars": 61407,
         "daysSincePush": 0,
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 1,
         "latestRelease": {
-          "tag": "1.15.20",
-          "publishedAt": "2026-09-04T12:42:21Z",
-          "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.20"
+          "tag": "1.15.47",
+          "publishedAt": "2026-11-30T13:42:56Z",
+          "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.47"
         }
       }
     },
     {
       "name": "LlamaIndex",
-      "onCard": true,
-      "onCardDetected": true,
+      "onCard": false,
+      "onCardDetected": false,
       "constraint": "data",
       "docs": [
         "https://docs.llamaindex.ai/"
@@ -510,10 +609,10 @@
       "repos": [
         {
           "fullName": "run-llama/llama_index",
-          "stars": 52018,
-          "forks": 8080,
-          "pushedAt": "2026-09-03T03:05:30Z",
-          "description": "LlamaIndex is the leading document agent and OCR platform",
+          "stars": 53094,
+          "forks": 8687,
+          "pushedAt": "2026-12-01T02:38:50Z",
+          "description": "LlamaIndex is the document processing platform for AI",
           "homepage": "https://developers.llamaindex.ai",
           "topics": [
             "agents",
@@ -529,28 +628,28 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "v0.14.24",
-            "publishedAt": "2026-08-19T18:48:01Z",
-            "url": "https://github.com/run-llama/llama_index/releases/tag/v0.14.24"
+            "tag": "v0.14.26",
+            "publishedAt": "2026-11-13T22:38:15Z",
+            "url": "https://github.com/run-llama/llama_index/releases/tag/v0.14.26"
           },
-          "daysSincePush": 1,
-          "daysSinceRelease": 15
+          "daysSincePush": 0,
+          "daysSinceRelease": 17
         }
       ],
       "signal": {
-        "stars": 52018,
-        "daysSincePush": 1,
-        "daysSinceRelease": 15,
+        "stars": 53094,
+        "daysSincePush": 0,
+        "daysSinceRelease": 17,
         "latestRelease": {
-          "tag": "v0.14.24",
-          "publishedAt": "2026-08-19T18:48:01Z",
-          "url": "https://github.com/run-llama/llama_index/releases/tag/v0.14.24"
+          "tag": "v0.14.26",
+          "publishedAt": "2026-11-13T22:38:15Z",
+          "url": "https://github.com/run-llama/llama_index/releases/tag/v0.14.26"
         }
       }
     },
     {
       "name": "Microsoft Agent Framework",
-      "onCard": true,
+      "onCard": false,
       "onCardDetected": true,
       "constraint": "enterprise",
       "docs": [
@@ -559,9 +658,9 @@
       "repos": [
         {
           "fullName": "microsoft/agent-framework",
-          "stars": 13329,
-          "forks": 2261,
-          "pushedAt": "2026-09-04T14:52:24Z",
+          "stars": 70,
+          "forks": 14,
+          "pushedAt": "2026-12-01T13:58:42Z",
           "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
           "homepage": "https://aka.ms/agent-framework",
           "topics": [
@@ -578,29 +677,29 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "python-1.17.0",
-            "publishedAt": "2026-09-03T09:49:35Z",
-            "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.17.0"
+            "tag": "python-1.26.0",
+            "publishedAt": "2026-11-13T08:28:16Z",
+            "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.26.0"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 1
+          "daysSinceRelease": 18
         }
       ],
       "signal": {
-        "stars": 13329,
+        "stars": 70,
         "daysSincePush": 0,
-        "daysSinceRelease": 1,
+        "daysSinceRelease": 18,
         "latestRelease": {
-          "tag": "python-1.17.0",
-          "publishedAt": "2026-09-03T09:49:35Z",
-          "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.17.0"
+          "tag": "python-1.26.0",
+          "publishedAt": "2026-11-13T08:28:16Z",
+          "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.26.0"
         }
       }
     },
     {
       "name": "OpenAI Agents SDK",
-      "onCard": true,
-      "onCardDetected": true,
+      "onCard": false,
+      "onCardDetected": false,
       "constraint": "handoffs",
       "docs": [
         "https://openai.github.io/openai-agents-python/"
@@ -608,9 +707,9 @@
       "repos": [
         {
           "fullName": "openai/openai-agents-python",
-          "stars": 29193,
-          "forks": 4662,
-          "pushedAt": "2026-09-02T00:50:20Z",
+          "stars": 30972,
+          "forks": 5150,
+          "pushedAt": "2026-12-01T10:17:20Z",
           "description": "A lightweight, powerful framework for multi-agent workflows",
           "homepage": "https://openai.github.io/openai-agents-python/",
           "topics": [
@@ -624,29 +723,29 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "v0.22.0",
-            "publishedAt": "2026-08-19T13:44:38Z",
-            "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.22.0"
+            "tag": "v0.26.1",
+            "publishedAt": "2026-11-30T18:53:08Z",
+            "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1"
           },
-          "daysSincePush": 2,
-          "daysSinceRelease": 16
+          "daysSincePush": 0,
+          "daysSinceRelease": 0
         }
       ],
       "signal": {
-        "stars": 29193,
-        "daysSincePush": 2,
-        "daysSinceRelease": 16,
+        "stars": 30972,
+        "daysSincePush": 0,
+        "daysSinceRelease": 0,
         "latestRelease": {
-          "tag": "v0.22.0",
-          "publishedAt": "2026-08-19T13:44:38Z",
-          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.22.0"
+          "tag": "v0.26.1",
+          "publishedAt": "2026-11-30T18:53:08Z",
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1"
         }
       }
     },
     {
       "name": "Claude Agent SDK",
-      "onCard": true,
-      "onCardDetected": true,
+      "onCard": false,
+      "onCardDetected": false,
       "constraint": "anthropic",
       "docs": [
         "https://code.claude.com/docs/en/agent-sdk/overview"
@@ -654,54 +753,54 @@
       "repos": [
         {
           "fullName": "anthropics/claude-agent-sdk-python",
-          "stars": 8035,
-          "forks": 1255,
-          "pushedAt": "2026-09-03T23:48:45Z",
+          "stars": 8680,
+          "forks": 1477,
+          "pushedAt": "2026-11-30T22:31:24Z",
           "description": null,
           "homepage": null,
           "topics": [],
           "archived": false,
           "latestRelease": {
-            "tag": "v0.2.152",
-            "publishedAt": "2026-09-02T22:48:51Z",
-            "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.152"
+            "tag": "v0.2.189",
+            "publishedAt": "2026-11-25T02:22:26Z",
+            "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.189"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 1
+          "daysSinceRelease": 6
         },
         {
           "fullName": "anthropics/claude-agent-sdk-typescript",
-          "stars": 1730,
-          "forks": 221,
-          "pushedAt": "2026-09-03T23:48:13Z",
+          "stars": 1915,
+          "forks": 259,
+          "pushedAt": "2026-11-30T22:30:09Z",
           "description": null,
           "homepage": null,
           "topics": [],
           "archived": false,
           "latestRelease": {
-            "tag": "v0.3.260",
-            "publishedAt": "2026-09-03T23:48:13Z",
-            "url": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.260"
+            "tag": "v0.3.333",
+            "publishedAt": "2026-11-30T22:30:09Z",
+            "url": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.333"
           },
           "daysSincePush": 0,
           "daysSinceRelease": 0
         }
       ],
       "signal": {
-        "stars": 8035,
+        "stars": 8680,
         "daysSincePush": 0,
-        "daysSinceRelease": 1,
+        "daysSinceRelease": 6,
         "latestRelease": {
-          "tag": "v0.2.152",
-          "publishedAt": "2026-09-02T22:48:51Z",
-          "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.152"
+          "tag": "v0.2.189",
+          "publishedAt": "2026-11-25T02:22:26Z",
+          "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.189"
         }
       }
     },
     {
       "name": "Pydantic AI",
-      "onCard": true,
-      "onCardDetected": true,
+      "onCard": false,
+      "onCardDetected": false,
       "constraint": "typed",
       "docs": [
         "https://ai.pydantic.dev/"
@@ -709,9 +808,9 @@
       "repos": [
         {
           "fullName": "pydantic/pydantic-ai",
-          "stars": 19723,
-          "forks": 2642,
-          "pushedAt": "2026-09-04T16:04:02Z",
+          "stars": 21482,
+          "forks": 3340,
+          "pushedAt": "2026-12-01T13:57:29Z",
           "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
           "homepage": "https://pydantic.dev/pydantic-ai",
           "topics": [
@@ -725,29 +824,29 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "v2.39.0",
-            "publishedAt": "2026-09-04T04:18:52Z",
-            "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.39.0"
+            "tag": "v2.77.0",
+            "publishedAt": "2026-11-27T23:32:31Z",
+            "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 0
+          "daysSinceRelease": 3
         }
       ],
       "signal": {
-        "stars": 19723,
+        "stars": 21482,
         "daysSincePush": 0,
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 3,
         "latestRelease": {
-          "tag": "v2.39.0",
-          "publishedAt": "2026-09-04T04:18:52Z",
-          "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.39.0"
+          "tag": "v2.77.0",
+          "publishedAt": "2026-11-27T23:32:31Z",
+          "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0"
         }
       }
     },
     {
       "name": "Google ADK",
-      "onCard": true,
-      "onCardDetected": true,
+      "onCard": false,
+      "onCardDetected": false,
       "constraint": "google",
       "docs": [
         "https://google.github.io/adk-docs/"
@@ -755,9 +854,9 @@
       "repos": [
         {
           "fullName": "google/adk-python",
-          "stars": 21409,
-          "forks": 3948,
-          "pushedAt": "2026-09-04T13:42:27Z",
+          "stars": 22466,
+          "forks": 4481,
+          "pushedAt": "2026-12-01T00:42:27Z",
           "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
           "homepage": "https://google.github.io/adk-docs/",
           "topics": [
@@ -780,22 +879,22 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "v2.8.0",
-            "publishedAt": "2026-08-26T23:25:15Z",
-            "url": "https://github.com/google/adk-python/releases/tag/v2.8.0"
+            "tag": "v2.15.1",
+            "publishedAt": "2026-11-25T01:01:43Z",
+            "url": "https://github.com/google/adk-python/releases/tag/v2.15.1"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 8
+          "daysSinceRelease": 6
         }
       ],
       "signal": {
-        "stars": 21409,
+        "stars": 22466,
         "daysSincePush": 0,
-        "daysSinceRelease": 8,
+        "daysSinceRelease": 6,
         "latestRelease": {
-          "tag": "v2.8.0",
-          "publishedAt": "2026-08-26T23:25:15Z",
-          "url": "https://github.com/google/adk-python/releases/tag/v2.8.0"
+          "tag": "v2.15.1",
+          "publishedAt": "2026-11-25T01:01:43Z",
+          "url": "https://github.com/google/adk-python/releases/tag/v2.15.1"
         }
       }
     },
@@ -810,9 +909,9 @@
       "repos": [
         {
           "fullName": "ag2ai/ag2",
-          "stars": 4901,
-          "forks": 713,
-          "pushedAt": "2026-09-04T15:09:32Z",
+          "stars": 5096,
+          "forks": 809,
+          "pushedAt": "2026-11-30T20:13:18Z",
           "description": "AG2 (formerly AutoGen): The Open-Source AgentOS.Join us at: https://discord.gg/sNGSwQME3x",
           "homepage": "https://ag2.ai",
           "topics": [
@@ -835,22 +934,22 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "v1.0.3",
-            "publishedAt": "2026-08-28T20:15:52Z",
-            "url": "https://github.com/ag2ai/ag2/releases/tag/v1.0.3"
+            "tag": "v1.4.0",
+            "publishedAt": "2026-11-29T16:38:27Z",
+            "url": "https://github.com/ag2ai/ag2/releases/tag/v1.4.0"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 6
+          "daysSinceRelease": 1
         }
       ],
       "signal": {
-        "stars": 4901,
+        "stars": 5096,
         "daysSincePush": 0,
-        "daysSinceRelease": 6,
+        "daysSinceRelease": 1,
         "latestRelease": {
-          "tag": "v1.0.3",
-          "publishedAt": "2026-08-28T20:15:52Z",
-          "url": "https://github.com/ag2ai/ag2/releases/tag/v1.0.3"
+          "tag": "v1.4.0",
+          "publishedAt": "2026-11-29T16:38:27Z",
+          "url": "https://github.com/ag2ai/ag2/releases/tag/v1.4.0"
         }
       }
     },
@@ -865,9 +964,9 @@
       "repos": [
         {
           "fullName": "microsoft/semantic-kernel",
-          "stars": 28530,
-          "forks": 4755,
-          "pushedAt": "2026-09-04T10:30:54Z",
+          "stars": 28820,
+          "forks": 4901,
+          "pushedAt": "2026-12-01T13:50:16Z",
           "description": "Integrate cutting-edge LLM technology quickly and easily into your apps",
           "homepage": "https://aka.ms/semantic-kernel",
           "topics": [
@@ -879,22 +978,22 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "dotnet-1.80.1",
-            "publishedAt": "2026-09-03T18:39:43Z",
-            "url": "https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.80.1"
+            "tag": "dotnet-1.82.0",
+            "publishedAt": "2026-11-07T01:00:07Z",
+            "url": "https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.82.0"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 0
+          "daysSinceRelease": 24
         }
       ],
       "signal": {
-        "stars": 28530,
+        "stars": 28820,
         "daysSincePush": 0,
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 24,
         "latestRelease": {
-          "tag": "dotnet-1.80.1",
-          "publishedAt": "2026-09-03T18:39:43Z",
-          "url": "https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.80.1"
+          "tag": "dotnet-1.82.0",
+          "publishedAt": "2026-11-07T01:00:07Z",
+          "url": "https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.82.0"
         }
       }
     },
@@ -909,9 +1008,9 @@
       "repos": [
         {
           "fullName": "deepset-ai/haystack",
-          "stars": 26416,
-          "forks": 3077,
-          "pushedAt": "2026-09-04T14:57:45Z",
+          "stars": 27146,
+          "forks": 3537,
+          "pushedAt": "2026-12-01T13:54:17Z",
           "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
           "homepage": "https://haystack.deepset.ai",
           "topics": [
@@ -938,22 +1037,22 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "v3.1.1",
-            "publishedAt": "2026-09-03T09:27:52Z",
-            "url": "https://github.com/deepset-ai/haystack/releases/tag/v3.1.1"
+            "tag": "v3.5.0",
+            "publishedAt": "2026-11-10T12:34:55Z",
+            "url": "https://github.com/deepset-ai/haystack/releases/tag/v3.5.0"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 1
+          "daysSinceRelease": 21
         }
       ],
       "signal": {
-        "stars": 26416,
+        "stars": 27146,
         "daysSincePush": 0,
-        "daysSinceRelease": 1,
+        "daysSinceRelease": 21,
         "latestRelease": {
-          "tag": "v3.1.1",
-          "publishedAt": "2026-09-03T09:27:52Z",
-          "url": "https://github.com/deepset-ai/haystack/releases/tag/v3.1.1"
+          "tag": "v3.5.0",
+          "publishedAt": "2026-11-10T12:34:55Z",
+          "url": "https://github.com/deepset-ai/haystack/releases/tag/v3.5.0"
         }
       }
     },
@@ -968,9 +1067,9 @@
       "repos": [
         {
           "fullName": "mastra-ai/mastra",
-          "stars": 27696,
-          "forks": 2731,
-          "pushedAt": "2026-09-04T15:54:16Z",
+          "stars": 29940,
+          "forks": 3165,
+          "pushedAt": "2026-12-01T14:00:22Z",
           "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
           "homepage": "https://mastra.ai",
           "topics": [
@@ -990,22 +1089,22 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "@mastra/core@1.64.0",
-            "publishedAt": "2026-09-04T13:14:28Z",
-            "url": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.64.0"
+            "tag": "@mastra/core@1.86.0",
+            "publishedAt": "2026-11-25T10:00:05Z",
+            "url": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.86.0"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 0
+          "daysSinceRelease": 6
         }
       ],
       "signal": {
-        "stars": 27696,
+        "stars": 29940,
         "daysSincePush": 0,
-        "daysSinceRelease": 0,
+        "daysSinceRelease": 6,
         "latestRelease": {
-          "tag": "@mastra/core@1.64.0",
-          "publishedAt": "2026-09-04T13:14:28Z",
-          "url": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.64.0"
+          "tag": "@mastra/core@1.86.0",
+          "publishedAt": "2026-11-25T10:00:05Z",
+          "url": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.86.0"
         }
       }
     },
@@ -1020,9 +1119,9 @@
       "repos": [
         {
           "fullName": "vercel/ai",
-          "stars": 26577,
-          "forks": 5074,
-          "pushedAt": "2026-09-04T16:03:45Z",
+          "stars": 28315,
+          "forks": 5771,
+          "pushedAt": "2026-12-01T12:36:26Z",
           "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents ",
           "homepage": "https://ai-sdk.dev",
           "topics": [
@@ -1044,22 +1143,22 @@
           ],
           "archived": false,
           "latestRelease": {
-            "tag": "@ai-sdk/workflow-harness@1.0.101",
-            "publishedAt": "2026-09-03T17:30:09Z",
-            "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.101"
+            "tag": "@ai-sdk/vue@2.0.295",
+            "publishedAt": "2026-11-30T18:58:58Z",
+            "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%402.0.295"
           },
           "daysSincePush": 0,
           "daysSinceRelease": 0
         }
       ],
       "signal": {
-        "stars": 26577,
+        "stars": 28315,
         "daysSincePush": 0,
         "daysSinceRelease": 0,
         "latestRelease": {
-          "tag": "@ai-sdk/workflow-harness@1.0.101",
-          "publishedAt": "2026-09-03T17:30:09Z",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.101"
+          "tag": "@ai-sdk/vue@2.0.295",
+          "publishedAt": "2026-11-30T18:58:58Z",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%402.0.295"
         }
       }
     },
@@ -1074,30 +1173,50 @@
       "repos": [
         {
           "fullName": "dapr/dapr-agents",
-          "stars": 744,
-          "forks": 137,
-          "pushedAt": "2026-08-30T12:18:04Z",
-          "description": "Build autonomous, resilient and observable AI agents with built-in workflow orchestration, security, statefulness and telemetry.",
+          "stars": 781,
+          "forks": 170,
+          "pushedAt": "2026-11-27T04:23:27Z",
+          "description": "Build durable, autonomous, resilient and observable AI agents with built-in workflow orchestration, security, statefulness and telemetry.",
           "homepage": "https://docs.dapr.io/developing-applications/dapr-agents/",
-          "topics": [],
+          "topics": [
+            "agentic-workflows",
+            "agents",
+            "agents-as-tools",
+            "agents-llm",
+            "ai-agents",
+            "dapr",
+            "dapr-pubsub",
+            "dapr-state-store",
+            "dapr-workflows",
+            "durable-agents",
+            "durable-execution",
+            "durable-workflows",
+            "llm",
+            "mcp",
+            "multi-agent",
+            "python",
+            "verifiable-ai",
+            "verifiable-execution",
+            "workflows"
+          ],
           "archived": false,
           "latestRelease": {
-            "tag": "v1.0.5",
-            "publishedAt": "2026-06-15T13:27:40Z",
-            "url": "https://github.com/dapr/dapr-agents/releases/tag/v1.0.5"
+            "tag": "v1.1.1",
+            "publishedAt": "2026-11-10T20:12:01Z",
+            "url": "https://github.com/dapr/dapr-agents/releases/tag/v1.1.1"
           },
-          "daysSincePush": 5,
-          "daysSinceRelease": 81
+          "daysSincePush": 4,
+          "daysSinceRelease": 20
         }
       ],
       "signal": {
-        "stars": 744,
-        "daysSincePush": 5,
-        "daysSinceRelease": 81,
+        "stars": 781,
+        "daysSincePush": 4,
+        "daysSinceRelease": 20,
         "latestRelease": {
-          "tag": "v1.0.5",
-          "publishedAt": "2026-06-15T13:27:40Z",
-          "url": "https://github.com/dapr/dapr-agents/releases/tag/v1.0.5"
+          "tag": "v1.1.1",
+          "publishedAt": "2026-11-10T20:12:01Z",
+          "url": "https://github.com/dapr/dapr-agents/releases/tag/v1.1.1"
         }
       }
     },
@@ -1112,9 +1231,9 @@
       "repos": [
         {
           "fullName": "modelcontextprotocol/specification",
-          "stars": 9132,
-          "forks": 1768,
-          "pushedAt": "2026-09-04T00:39:14Z",
+          "stars": 9803,
+          "forks": 1937,
+          "pushedAt": "2026-12-01T08:00:52Z",
           "description": "Specification and documentation for the Model Context Protocol",
           "homepage": "https://modelcontextprotocol.io",
           "topics": [
@@ -1130,34 +1249,34 @@
             "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/releases/tag/2026-07-28"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 37
+          "daysSinceRelease": 125
         },
         {
           "fullName": "modelcontextprotocol/servers",
-          "stars": 90076,
-          "forks": 11555,
-          "pushedAt": "2026-09-03T01:42:26Z",
-          "description": "Model Context Protocol Servers",
+          "stars": 92417,
+          "forks": 12011,
+          "pushedAt": "2026-11-30T11:38:29Z",
+          "description": "Model Context Protocol Reference Servers",
           "homepage": "https://modelcontextprotocol.io",
           "topics": [],
           "archived": false,
           "latestRelease": {
-            "tag": "2026.8.31",
-            "publishedAt": "2026-08-31T20:34:32Z",
-            "url": "https://github.com/modelcontextprotocol/servers/releases/tag/2026.8.31"
+            "tag": "v2.6.0",
+            "publishedAt": "2026-11-27T09:51:35Z",
+            "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0"
           },
           "daysSincePush": 1,
-          "daysSinceRelease": 3
+          "daysSinceRelease": 4
         }
       ],
       "signal": {
-        "stars": 90076,
+        "stars": 92417,
         "daysSincePush": 1,
-        "daysSinceRelease": 3,
+        "daysSinceRelease": 4,
         "latestRelease": {
-          "tag": "2026.8.31",
-          "publishedAt": "2026-08-31T20:34:32Z",
-          "url": "https://github.com/modelcontextprotocol/servers/releases/tag/2026.8.31"
+          "tag": "v2.6.0",
+          "publishedAt": "2026-11-27T09:51:35Z",
+          "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0"
         }
       }
     },
@@ -1172,9 +1291,9 @@
       "repos": [
         {
           "fullName": "a2aproject/A2A",
-          "stars": 25629,
-          "forks": 2594,
-          "pushedAt": "2026-09-04T15:49:37Z",
+          "stars": 26767,
+          "forks": 2726,
+          "pushedAt": "2026-12-01T13:06:56Z",
           "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
           "homepage": "https://a2a-protocol.org/",
           "topics": [
@@ -1193,13 +1312,13 @@
             "url": "https://github.com/a2aproject/A2A/releases/tag/v1.0.1"
           },
           "daysSincePush": 0,
-          "daysSinceRelease": 99
+          "daysSinceRelease": 187
         }
       ],
       "signal": {
-        "stars": 25629,
+        "stars": 26767,
         "daysSincePush": 0,
-        "daysSinceRelease": 99,
+        "daysSinceRelease": 187,
         "latestRelease": {
           "tag": "v1.0.1",
           "publishedAt": "2026-05-28T11:34:36Z",
@@ -1215,23 +1334,23 @@
       "top": [
         {
           "fullName": "obra/superpowers",
-          "stars": 281702
+          "stars": 331366
         },
         {
           "fullName": "langchain-ai/langchain",
-          "stars": 145641
+          "stars": 150238
         },
         {
           "fullName": "FoundationAgents/MetaGPT",
-          "stars": 70221
+          "stars": 71543
         },
         {
           "fullName": "microsoft/autogen",
-          "stars": 60800
+          "stars": 61962
         },
         {
           "fullName": "crewAIInc/crewAI",
-          "stars": 58087
+          "stars": 61407
         }
       ]
     },
@@ -1241,7 +1360,7 @@
       "top": [
         {
           "fullName": "lofcz/LLMTornado",
-          "stars": 639
+          "stars": 656
         }
       ]
     },
@@ -1250,24 +1369,24 @@
       "error": null,
       "top": [
         {
-          "fullName": "nanocoai/nanoclaw",
-          "stars": 30698
-        },
-        {
           "fullName": "anthropics/claude-agent-sdk-python",
-          "stars": 8035
+          "stars": 8680
         },
         {
           "fullName": "openai/openai-cs-agents-demo",
-          "stars": 6567
+          "stars": 6627
         },
         {
           "fullName": "AgentOps-AI/agentops",
-          "stars": 5808
+          "stars": 5979
+        },
+        {
+          "fullName": "UditAkhourii/adhd",
+          "stars": 4614
         },
         {
           "fullName": "panaversity/learn-agentic-ai",
-          "stars": 4352
+          "stars": 4411
         }
       ]
     },
@@ -1277,23 +1396,23 @@
       "top": [
         {
           "fullName": "modelcontextprotocol/servers",
-          "stars": 90076
+          "stars": 92417
         },
         {
           "fullName": "modelcontextprotocol/python-sdk",
-          "stars": 24205
+          "stars": 25026
         },
         {
           "fullName": "modelcontextprotocol/typescript-sdk",
-          "stars": 13325
+          "stars": 13853
         },
         {
           "fullName": "hangwin/mcp-chrome",
-          "stars": 12386
+          "stars": 12569
         },
         {
           "fullName": "modelcontextprotocol/registry",
-          "stars": 7218
+          "stars": 7519
         }
       ]
     }
